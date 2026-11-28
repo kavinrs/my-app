@@ -1,0 +1,38 @@
+services:
+  nodeapp:
+    build: .
+    image: nodeapp-image
+    container_name: nodeapp-container
+    restart: always
+    port: 
+      - 3000:3000
+    networks:
+      - mongodb-network
+  mongodb:
+    image: mongo:latest
+    container_name: mongodb-container
+    restart: always
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: password
+    ports: 
+      - 27017:27017
+    networks:
+      - mongodb-network
+  
+  mongodb-express:
+    image: mongo-express:latest
+    container_name: mongodbexpress-container
+    restart: always
+    depends_on:
+      - mongodb
+    environment:
+      ME_CONFIG_MONGODB_URL: mongodb://admin:password@mongodb:27017/?authSource=admin
+      ME_CONFIG_BASICAUTH: false
+    ports:
+      - 8081:8081
+    networks:
+      - mongodb-network
+networks:
+  mongodb-network:
+    driver: bridge
