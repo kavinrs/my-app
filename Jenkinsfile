@@ -81,16 +81,16 @@ pipeline{
                         export IMAGE_URI
 
                         docker compose \
-                            -f compose.prod.yaml pull
+                            -f compose.yaml pull
 
                         echo "Starting production containers..."
 
                         docker compose \
-                            -f compose.prod.yaml up -d --remove-orphans
+                            -f compose.yaml up -d --remove-orphans
 
                         echo "Deployment completed!"
 
-                        docker compose -f compose.prod.yaml ps
+                        docker compose -f compose.yaml ps
 
                         REMOTE
                     
