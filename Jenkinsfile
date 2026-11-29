@@ -6,7 +6,7 @@ pipeline{
         ECR_URL= "823564786042.dkr.ecr.us-east-1.amazonaws.com"
         IMG_NAME= "my-app"
         EC2_USER="ubuntu"
-        HOST="54.175.201.58"
+        HOST="98.84.168.233"
     }
 
     options{
