@@ -92,7 +92,7 @@ pipeline{
 
                         docker compose -f compose.yaml ps
 
-                        REMOTE
+                    REMOTE
                     
                     '''
                 }
