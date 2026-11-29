@@ -3,7 +3,7 @@ pipeline{
 
     environment{
         AWS_REGION= "us-east-1"
-        ECR_URL= "823564786042.dkr.ecr.ap-south-1.amazonaws.com"
+        ECR_URL= "823564786042.dkr.ecr.us-east-1.amazonaws.com"
         IMG_NAME= "my-app"
         EC2_USER="ubuntu"
         HOST="54.175.201.58"
