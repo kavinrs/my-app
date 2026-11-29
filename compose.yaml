@@ -1,7 +1,6 @@
 services:
   nodeapp:
-    build: .
-    image: nodeapp-image
+    image: ${IMAGE_URI}
     container_name: nodeapp-container
     restart: always
     port: 
