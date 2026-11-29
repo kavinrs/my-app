@@ -3,7 +3,7 @@ services:
     image: ${IMAGE_URI}
     container_name: nodeapp-container
     restart: always
-    port: 
+    ports: 
       - 3000:3000
     networks:
       - mongodb-network
