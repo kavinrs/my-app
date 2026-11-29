@@ -5,7 +5,7 @@ ENV MONGO_DB_USERNAME=admin \
 
 WORKDIR my-application/
 
-COPY /app/package*.json .
+COPY /app/package*.json ./
 
 RUN npm install
 
