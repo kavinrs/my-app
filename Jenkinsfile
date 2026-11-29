@@ -91,8 +91,8 @@ pipeline{
                         echo "Deployment completed!"
 
                         docker compose -f compose.yaml ps
-
-                    REMOTE
+                        
+REMOTE
                     
                     '''
                 }
